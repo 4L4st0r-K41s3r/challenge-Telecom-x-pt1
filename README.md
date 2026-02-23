@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/ingridcristh/challenge2-data-science-LATAM/ref
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/telecomx-churn-analysis.git
+git clone https://github.com/4L4st0r-K41s3r/challenge-Telecom-x-pt1.git
 cd telecomx-churn-analysis
 ```
 
